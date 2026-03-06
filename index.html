@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Milkdrop 2077</title>
+    <style>
+      body {
+        margin: 0;
+        background: #000;
+        overflow: hidden;
+      }
+      #ui-menu {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 100;
+        text-align: center;
+        background: rgba(0, 0, 0, 0.8);
+        padding: 30px;
+        border: 1px solid #9333ea;
+      }
+      button {
+        margin: 10px;
+        padding: 10px 20px;
+        cursor: pointer;
+      }
+
+      h2 {
+        color: white;
+      }
+      #app {
+        font-family: monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="visualizer"></canvas>
+
+      <div id="ui-menu">
+        <h2>Select Audio Source</h2>
+        <button onclick="startVisualizer('mic')">Use Microphone</button>
+        <button onclick="startVisualizer('speaker')">Use Song File</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

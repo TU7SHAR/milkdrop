@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: monospace;
+}
+
+body {
+  margin: 0;
+  background-color: #000;
+  overflow: hidden;
+}
+
+#visualizer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1; /* Behind the button */
+}
+
+#playBtn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 20px 40px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  background-color: #9333ea; /* Purple to match your theme */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 10; /* Ensure it is on top of everything */
+  box-shadow: 0 0 20px rgba(147, 51, 234, 0.5);
+  transition: transform 0.2s;
+}
+
+#playBtn:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+}
